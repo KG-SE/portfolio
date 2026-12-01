@@ -52,6 +52,25 @@ const projects = [
   {
     id: 3,
 
+    title: "Python Expense Tracker",
+
+    image: "/projects/expense-tracker.png",
+
+    description:
+      "A console-based application to manage daily expenses, calculate total spending, and track category-wise expenses.",
+
+    technologies: [
+      "Python"
+    ],
+
+    github: "https://github.com/KG-SE/python-expense-tracker",
+
+    featured: true
+  },
+
+  {
+    id: 4,
+
     title: "Currency Converter",
 
     image: "/projects/currency.png",
@@ -69,7 +88,7 @@ const projects = [
 
     live: "https://kg-se.github.io/currency-converter/",
 
-    featured: true
+    featured: false
   },
 
   {
