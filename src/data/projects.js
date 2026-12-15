@@ -132,7 +132,7 @@ const projects = [
 
     github: "https://github.com/KG-SE/calculator",
 
-    live: "https://kg-se.github.io/calculator/",
+    live: "https://kg-se.github.io/javascript-calculator/",
 
     featured: false
   },
@@ -155,7 +155,7 @@ const projects = [
 
     github: "https://github.com/KG-SE/tic-tac-toe_game",
 
-    live: "https://kg-se.github.io/tic-tac-toe_game/",
+    live: "https://kg-se.github.io/tic-tac-toe-game/",
 
     featured: false
   }
