@@ -52,9 +52,28 @@ const projects = [
   {
     id: 3,
 
+    title: 'Python Simple Text Editor',
+
+    image: '/projects/text-editor.png',
+
+    description: 'A GUI-based desktop application designed to create, edit, and manage text documents efficiently.',
+
+    technologies: [
+      'Python',
+      'Tkinter'
+    ],
+
+    github: 'https://github.com/KG-SE/python-simple-text-editor',
+
+    featured: true
+  },
+
+  {
+    id: 4,
+
     title: "Python Expense Tracker",
 
-    image: "/projects/expense-tracker.png",
+    image: "/projects/menu.png",
 
     description:
       "A console-based application to manage daily expenses, calculate total spending, and track category-wise expenses.",
@@ -65,11 +84,11 @@ const projects = [
 
     github: "https://github.com/KG-SE/python-expense-tracker",
 
-    featured: true
+    featured: false
   },
 
   {
-    id: 4,
+    id: 5,
 
     title: "Currency Converter",
 
@@ -92,7 +111,25 @@ const projects = [
   },
 
   {
-    id: 4,
+    id: 6,
+
+    title: 'Python Rule-Based Chatbot',
+
+    image: '/projects/chatbot.png',
+
+    description: 'A console-based chatbot designed to provide interactive responses using predefined keywords and rules.',
+
+    technologies: [
+      'Python'
+    ],
+
+    github: 'https://github.com/KG-SE/python-rule-based-chatbot',
+
+    featured: false
+  },
+
+  {
+    id: 7,
 
     title: "Rock Paper Scissors",
 
@@ -115,7 +152,7 @@ const projects = [
   },
 
   {
-    id: 5,
+    id: 8,
 
     title: "Calculator",
 
@@ -132,13 +169,13 @@ const projects = [
 
     github: "https://github.com/KG-SE/calculator",
 
-    live: "https://kg-se.github.io/javascript-calculator/",
+    live: "https://kg-se.github.io/calculator/",
 
     featured: false
   },
 
   {
-    id: 6,
+    id: 9,
 
     title: "Tic Tac Toe",
 
@@ -155,7 +192,7 @@ const projects = [
 
     github: "https://github.com/KG-SE/tic-tac-toe_game",
 
-    live: "https://kg-se.github.io/tic-tac-toe-game/",
+    live: "https://kg-se.github.io/tic-tac-toe_game/",
 
     featured: false
   }

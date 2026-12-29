@@ -7,6 +7,7 @@ const personal = {
 
   roles: [
     "Frontend Developer",
+    "Python Fundamentals",
     "Software Engineer",
     "React.js Developer",
     "JavaScript Enthusiast",

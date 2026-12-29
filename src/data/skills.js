@@ -8,7 +8,7 @@ const skills = {
 
     "CSS3",
 
-    "Python (Learner)",
+    "Python (Fundamentals)",
 
     "Bootstrap 5",
 
@@ -25,11 +25,7 @@ const skills = {
     "Debugging",
 
     "Code Organization",
-
-    "Testing (Basic)",
-
-    "Attention to Detail",
-  ],
+ ],
 
   tools: [
     "Visual Studio Code",
@@ -49,7 +45,7 @@ const skills = {
     "Microsoft PowerPoint",
   ],
 
-  softSkills: ["Teamwork", "Communication", "Time Management", "Quick Learner"],
+  softSkills: ["Teamwork", "Communication", "Time Management", "Quick Learner", "Attention to Detail"],
 };
 
 export default skills;
