@@ -14,8 +14,6 @@
 
 ![Responsive](https://img.shields.io/badge/Responsive-Design-success?style=for-the-badge)
 
-![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
-
 ---
 
 ## 📖 About

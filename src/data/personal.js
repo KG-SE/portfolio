@@ -13,7 +13,7 @@ const personal = {
     "JavaScript Enthusiast",
   ],
 
-  bio: "Passionate Frontend Developer and Software Engineering graduate with a strong interest in building responsive, modern, and user-friendly web applications. I enjoy transforming ideas into clean, interactive interfaces using React.js, JavaScript (ES6+), Bootstrap, HTML5, and CSS3. Currently expanding my programming skills by learning Python while continuously improving my technical abilities through hands-on projects and practical experience.",
+  bio: "Passionate Frontend Developer and Software Engineering graduate with a strong interest in building responsive, modern, and user-friendly web applications. I enjoy transforming ideas into clean, interactive interfaces using React.js, JavaScript (ES6+), Bootstrap, HTML5, and CSS3. Currently strengthening Python programming skills through practical projects, while continuously improving my technical abilities through hands-on projects and practical experience.",
 
   city: "Hyderabad, Pakistan",
 
